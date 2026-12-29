@@ -13,7 +13,9 @@
 
 ## Documentation
 - **[SynthStringFX v1.0 User Manual (EN) (PDF)](Docs/SynthStringFX_User_Manual_EN.pdf)**
+- **[SynthStringFX v1.0 User Manual (MULTILANG — EN / FR / ES / DE / IT / PT / JA) (PDF)](Docs/SynthStringFX_User_Manual_MULTILANG.pdf)**
 
 ## Downloads
 - Check the **[Releases](https://github.com/guitarland/SynthstringFX/releases)** page for Windows and macOS installers (coming soon after final testing).
 - Official website: https://nam-nemesis.pages.dev/pedals
+
